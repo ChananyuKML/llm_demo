@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+ultralytics
+openai-whisper
+python-multipart
+ollama
